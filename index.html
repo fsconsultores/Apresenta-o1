@@ -1,0 +1,468 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>FS-Orçamentos — Plataforma de Orçamentos de Obras | FS Consultores</title>
+<meta name="description" content="FS-Orçamentos: a plataforma corporativa da FS Consultores para elaboração, auditoria e controle de orçamentos de obras.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ============================================================ -->
+<!-- ICON SPRITE                                                   -->
+<!-- ============================================================ -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+<defs>
+<g id="ic-arrow-right" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></g>
+<g id="ic-menu" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7h16M4 12h16M4 17h16"/></g>
+<g id="ic-x" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 6l12 12M18 6L6 18"/></g>
+<g id="ic-database" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="6" rx="8" ry="3"/><path d="M4 6v12c0 1.66 3.58 3 8 3s8-1.34 8-3V6"/><path d="M4 12c0 1.66 3.58 3 8 3s8-1.34 8-3"/></g>
+<g id="ic-upload" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 16V4M7 9l5-5 5 5"/><path d="M4 16v3a2 2 0 002 2h12a2 2 0 002-2v-3"/></g>
+<g id="ic-grid" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></g>
+<g id="ic-file" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8z"/><path d="M14 2v6h6"/><path d="M8 13h8M8 17h8M8 9h2"/></g>
+<g id="ic-bar-chart" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21h18"/><rect x="6" y="12" width="3" height="9"/><rect x="14" y="7" width="3" height="14"/><rect x="10" y="16" width="3" height="5"/></g>
+<g id="ic-branch" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="6" cy="6" r="2.5"/><circle cx="6" cy="18" r="2.5"/><circle cx="18" cy="9" r="2.5"/><path d="M6 8.5v7M6 12c4 0 6-1 6-3"/></g>
+<g id="ic-activity" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h4l3 8 4-16 3 8h4"/></g>
+<g id="ic-check" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></g>
+<g id="ic-check-circle" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M8 12.5l2.5 2.5L16 9"/></g>
+<g id="ic-trend" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 17l6-6 4 4 8-9"/><path d="M15 6h6v6"/></g>
+<g id="ic-shield" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l7 3v6c0 4.5-3 7.7-7 9-4-1.3-7-4.5-7-9V6z"/><path d="M9 12l2 2 4-4"/></g>
+<g id="ic-clock" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.5 2"/></g>
+<g id="ic-layers" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2l9 5-9 5-9-5 9-5z"/><path d="M3 12l9 5 9-5M3 17l9 5 9-5"/></g>
+<g id="ic-zap" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2L4 14h7l-1 8 9-12h-7l1-8z"/></g>
+<g id="ic-settings" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 00.33 1.82l.06.06a2 2 0 11-2.83 2.83l-.06-.06a1.65 1.65 0 00-1.82-.33 1.65 1.65 0 00-1 1.51V21a2 2 0 01-4 0v-.09A1.65 1.65 0 009 19.4a1.65 1.65 0 00-1.82.33l-.06.06a2 2 0 11-2.83-2.83l.06-.06A1.65 1.65 0 004.6 15a1.65 1.65 0 00-1.51-1H3a2 2 0 010-4h.09A1.65 1.65 0 004.6 9a1.65 1.65 0 00-.33-1.82l-.06-.06a2 2 0 112.83-2.83l.06.06A1.65 1.65 0 009 4.6a1.65 1.65 0 001-1.51V3a2 2 0 014 0v.09a1.65 1.65 0 001 1.51 1.65 1.65 0 001.82-.33l.06-.06a2 2 0 112.83 2.83l-.06.06A1.65 1.65 0 0019.4 9a1.65 1.65 0 001.51 1H21a2 2 0 010 4h-.09a1.65 1.65 0 00-1.51 1z"/></g>
+<g id="ic-users" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 00-3-3.87M16 3.13a4 4 0 010 7.75"/></g>
+<g id="ic-alert" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 9v4M12 17h.01"/><path d="M10.29 3.86l-8.18 14.18A1.5 1.5 0 003.5 20.5h17a1.5 1.5 0 001.4-2.46L13.71 3.86a1.5 1.5 0 00-2.42 0z"/></g>
+<g id="ic-refresh" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a9 9 0 11-3-6.7"/><path d="M21 3v6h-6"/></g>
+<g id="ic-arrow-down" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M6 13l6 6 6-6"/></g>
+<g id="ic-target" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1.2" fill="currentColor" stroke="none"/></g>
+<g id="ic-plug" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 2v5M15 2v5M6 7h12l-1 5a5 5 0 01-10 0z"/><path d="M12 17v5"/></g>
+<g id="ic-zoom" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.35-4.35M11 8v6M8 11h6"/></g>
+</defs>
+</svg>
+
+<!-- ============================================================ -->
+<!-- TOPBAR                                                        -->
+<!-- ============================================================ -->
+<header class="topbar" id="topbar">
+  <a href="#topo" class="brand"><span class="mark">FS</span><span>FS-Orçamentos<small>by FS Consultores</small></span></a>
+  <nav class="nav-desktop" id="navDesktop">
+    <a href="#problema">O problema</a>
+    <a href="#solucao">Solução</a>
+    <a href="#funcionalidades">Plataforma</a>
+    <a href="#beneficios">Benefícios</a>
+    <a href="#roadmap">Roadmap</a>
+  </nav>
+  <a href="#encerramento" class="cta-mini">Falar com a equipe</a>
+  <button class="nav-toggle" id="navToggle" aria-label="Abrir menu" aria-expanded="false">
+    <svg><use href="#ic-menu"/></svg>
+  </button>
+</header>
+<nav class="nav-mobile" id="navMobile">
+  <a href="#problema">O problema</a>
+  <a href="#solucao">Solução</a>
+  <a href="#funcionalidades">Plataforma</a>
+  <a href="#beneficios">Benefícios</a>
+  <a href="#indicadores">Indicadores</a>
+  <a href="#roadmap">Roadmap</a>
+  <a href="#encerramento">Contato</a>
+</nav>
+
+<main id="topo">
+
+<!-- ============================================================ -->
+<!-- 1. HERO                                                       -->
+<!-- ============================================================ -->
+<section class="hero">
+  <div class="blueprint-bg"></div>
+  <div class="wrap hero-grid">
+    <div class="hero-copy">
+      <div class="hero-eyebrow"><span class="dot"></span> Software próprio · FS Consultores</div>
+      <h1 class="reveal in">FS-Orçamentos<span class="accent">engenharia de custos, sem planilha solta.</span></h1>
+      <p class="lede reveal in reveal-delay-1">Plataforma completa para elaboração de orçamentos de obras — bases oficiais centralizadas, cálculo automático, curva ABC e auditoria completa em um só lugar.</p>
+      <div class="hero-actions reveal in reveal-delay-2">
+        <a href="#solucao" class="btn btn-primary">Conhecer plataforma <svg><use href="#ic-arrow-right"/></svg></a>
+        <a href="#funcionalidades" class="btn-ghost">Ver funcionalidades</a>
+      </div>
+      <div class="hero-stats reveal in reveal-delay-3">
+        <div class="stat"><b data-count="9">0</b><span>Orçamentos ativos</span></div>
+        <div class="stat"><b data-count="5">0</b><span>Bases oficiais integradas</span></div>
+        <div class="stat"><b data-count="100" data-suffix="%">0</b><span>Rastreabilidade</span></div>
+      </div>
+    </div>
+    <div class="hero-visual reveal in reveal-delay-2">
+      <div class="device">
+        <div class="device-bar"><span></span><span></span><span></span><span class="url">app.fsconsultores.com.br/inicio</span></div>
+        <img src="assets/shot_dashboard.jpg" alt="Dashboard inicial do FS-Orçamentos" loading="eager" class="zoomable" data-caption="Dashboard inicial do FS-Orçamentos"><span class="zoom-hint"><svg><use href="#ic-zoom"/></svg></span>
+      </div>
+      <div class="hero-floaters">
+        <div class="floater f1"><div class="ic"><svg><use href="#ic-check-circle"/></svg></div><div><b>Cálculo concluído</b><span>248 composições</span></div></div>
+        <div class="floater f2"><div class="ic"><svg><use href="#ic-database"/></svg></div><div><b>SINAPI conectado</b><span>5.768 insumos</span></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================ -->
+<!-- 2. ÍNDICE                                                     -->
+<!-- ============================================================ -->
+<section class="index-section" id="indice">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <div class="eyebrow"><b>00</b> Índice</div>
+      <h2>O que você vai ver nesta apresentação</h2>
+      <p>Um panorama completo — do problema que motivou o desenvolvimento até o roadmap dos próximos módulos.</p>
+    </div>
+    <div class="index-grid reveal">
+      <a class="index-item" href="#problema"><span class="num">01</span><div class="txt"><b>O problema</b><span>Como o orçamento é feito hoje, fora do sistema</span></div><svg><use href="#ic-arrow-right"/></svg></a>
+      <a class="index-item" href="#solucao"><span class="num">02</span><div class="txt"><b>Nossa solução</b><span>Arquitetura e fluxo do FS-Orçamentos</span></div><svg><use href="#ic-arrow-right"/></svg></a>
+      <a class="index-item" href="#funcionalidades"><span class="num">03</span><div class="txt"><b>Plataforma</b><span>Dashboard, planilha, insumos, composições, relatórios</span></div><svg><use href="#ic-arrow-right"/></svg></a>
+      <a class="index-item" href="#rastreabilidade"><span class="num">04</span><div class="txt"><b>Versão &amp; auditoria</b><span>Versionamento e logs de todo o sistema</span></div><svg><use href="#ic-arrow-right"/></svg></a>
+      <a class="index-item" href="#beneficios"><span class="num">05</span><div class="txt"><b>Benefícios</b><span>O que muda na rotina do orçamentista</span></div><svg><use href="#ic-arrow-right"/></svg></a>
+      <a class="index-item" href="#indicadores"><span class="num">06</span><div class="txt"><b>Indicadores</b><span>Números da operação até aqui</span></div><svg><use href="#ic-arrow-right"/></svg></a>
+      <a class="index-item" href="#roadmap"><span class="num">07</span><div class="txt"><b>Roadmap</b><span>Próximos módulos em desenvolvimento</span></div><svg><use href="#ic-arrow-right"/></svg></a>
+      <a class="index-item" href="#encerramento"><span class="num">08</span><div class="txt"><b>Encerramento</b><span>Visão geral e contato</span></div><svg><use href="#ic-arrow-right"/></svg></a>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================ -->
+<!-- 3. O PROBLEMA                                                 -->
+<!-- ============================================================ -->
+<section id="problema">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <div class="eyebrow"><b>01</b> O problema</div>
+      <h2>O orçamento de obra ainda nasce numa planilha solta</h2>
+      <p>Sem um repositório central, cada novo projeto reinicia o mesmo ciclo manual — e cada etapa manual é uma nova chance de erro.</p>
+    </div>
+
+    <div class="problem-track reveal">
+      <div class="problem-card"><span class="n">Passo 1</span><b>Excel</b></div>
+      <span class="problem-arrow"><svg viewBox="0 0 24 24"><use href="#ic-arrow-right"/></svg></span>
+      <div class="problem-card"><span class="n">Passo 2</span><b>Importação manual</b></div>
+      <span class="problem-arrow"><svg viewBox="0 0 24 24"><use href="#ic-arrow-right"/></svg></span>
+      <div class="problem-card"><span class="n">Passo 3</span><b>Duplicação de orçamento</b></div>
+      <span class="problem-arrow"><svg viewBox="0 0 24 24"><use href="#ic-arrow-right"/></svg></span>
+      <div class="problem-card"><span class="n">Passo 4</span><b>Atualização manual</b></div>
+    </div>
+    <div class="problem-track reveal" style="margin-top:14px">
+      <div class="problem-card"><span class="n">Passo 5</span><b>Retrabalho</b></div>
+      <span class="problem-arrow"><svg viewBox="0 0 24 24"><use href="#ic-arrow-right"/></svg></span>
+      <div class="problem-card"><span class="n">Passo 6</span><b>Erros de preço e fórmula</b></div>
+      <span class="problem-arrow"><svg viewBox="0 0 24 24"><use href="#ic-arrow-right"/></svg></span>
+      <div class="problem-card"><span class="n">Passo 7</span><b>Sem rastreabilidade</b></div>
+    </div>
+
+    <div class="problem-outcome reveal">
+      <svg><use href="#ic-alert"/></svg>
+      <div><b>Resultado: cada orçamentista tem sua própria versão da verdade.</b><span>Sem base comum, revisar ou auditar um orçamento antigo vira um projeto à parte.</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================ -->
+<!-- 4. NOSSA SOLUÇÃO                                              -->
+<!-- ============================================================ -->
+<section id="solucao" style="background:var(--mist)">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <div class="eyebrow"><b>02</b> Nossa solução</div>
+      <h2>Um motor único, do insumo ao relatório final</h2>
+      <p>O FS-Orçamentos organiza toda a cadeia de custos em oito etapas conectadas — cada uma delas auditável e reutilizável no próximo projeto.</p>
+    </div>
+
+    <div class="solution-diagram reveal">
+      <div class="sol-node"><div class="ic"><svg><use href="#ic-database"/></svg></div><span class="step">Etapa 01</span><b>Base global</b><span>SINAPI, DNIT, DER, SUDECAP e base própria, sempre atualizadas.</span></div>
+      <div class="sol-node"><div class="ic"><svg><use href="#ic-file"/></svg></div><span class="step">Etapa 02</span><b>Novo projeto</b><span>Estrutura e configurações já nascem prontas.</span></div>
+      <div class="sol-node"><div class="ic"><svg><use href="#ic-upload"/></svg></div><span class="step">Etapa 03</span><b>Importação</b><span>Bases selecionadas entram automaticamente no orçamento.</span></div>
+      <div class="sol-node"><div class="ic"><svg><use href="#ic-grid"/></svg></div><span class="step">Etapa 04</span><b>Planilhas</b><span>Estrutura hierárquica com numeração automática.</span></div>
+      <div class="sol-node"><div class="ic"><svg><use href="#ic-zap"/></svg></div><span class="step">Etapa 05</span><b>Motor de cálculo</b><span>Custos nunca digitados — sempre calculados.</span></div>
+      <div class="sol-node"><div class="ic"><svg><use href="#ic-bar-chart"/></svg></div><span class="step">Etapa 06</span><b>Relatórios</b><span>Caderno de Orçamento, Planilha analítica, sintética, PDF e Excel.</span></div>
+      <div class="sol-node"><div class="ic"><svg><use href="#ic-trend"/></svg></div><span class="step">Etapa 07</span><b>Curva ABC</b><span>Onde está o custo, em um clique.</span></div>
+      <div class="sol-node"><div class="ic"><svg><use href="#ic-shield"/></svg></div><span class="step">Etapa 08</span><b>Auditoria</b><span>Versão e log de cada alteração, sempre.</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================ -->
+<!-- 5. FUNCIONALIDADES                                            -->
+<!-- ============================================================ -->
+<section id="funcionalidades" class="features-section">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <div class="eyebrow"><b>03</b> Plataforma</div>
+      <h2>Tudo o que o orçamentista precisa, numa só tela</h2>
+      <p>Da base global ao relatório final — cada área do sistema foi desenhada para reduzir cliques e eliminar retrabalho.</p>
+    </div>
+
+    <!-- Dashboard -->
+    <div class="spotlight reveal">
+      <div class="spotlight-text">
+        <div class="eyebrow"><b>3.1</b> Visão geral</div>
+        <h3>Um painel de comando para todos os projetos</h3>
+        <p>Ao entrar no sistema, o orçamentista já vê o que importa: projetos ativos, valor total orçado e o histórico recente de alterações — sem precisar navegar por menus.</p>
+        <ul class="spotlight-list">
+          <li><svg><use href="#ic-check"/></svg> Acesso rápido aos orçamentos recentes</li>
+          <li><svg><use href="#ic-check"/></svg> Valor total consolidado de todos os projetos</li>
+          <li><svg><use href="#ic-check"/></svg> Atividades e commits das últimas alterações</li>
+        </ul>
+      </div>
+      <div class="spotlight-visual">
+        <span class="tag">Dashboard inicial( Em estudo )</span>
+        <div class="device">
+          <div class="device-bar"><span></span><span></span><span></span><span class="url">/inicio</span></div>
+          <img src="assets/shot_dashboard.jpg" alt="Tela de dashboard inicial do FS-Orçamentos" loading="lazy" class="zoomable" data-caption="Tela de dashboard inicial do FS-Orçamentos"><span class="zoom-hint"><svg><use href="#ic-zoom"/></svg></span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Base Global + Criação inteligente -->
+    <div class="spotlight reverse reveal">
+      <div class="spotlight-text">
+        <div class="eyebrow"><b>3.2</b> Base global</div>
+        <h3>Uma biblioteca única, reutilizada em todo orçamento</h3>
+        <p>SINAPI, DNIT, DER, SUDECAP e a base própria da empresa vivem em um repositório central. Ao criar um novo orçamento, basta selecionar quais bases usar — o sistema importa tudo automaticamente, sem repetir arquivos.</p>
+        <ul class="spotlight-list">
+          <li><svg><use href="#ic-check"/></svg> Nenhuma importação repetida entre projetos</li>
+          <li><svg><use href="#ic-check"/></svg> Preços atualizados por projetos</li>
+          <li><svg><use href="#ic-check"/></svg> Projeto pronto para uso assim que é criado</li>
+        </ul>
+      </div>
+      <div class="spotlight-visual">
+        <span class="tag">Criar orçamento · bases padrão</span>
+        <div class="device">
+          <div class="device-bar"><span></span><span></span><span></span><span class="url">/orcamentos/novo</span></div>
+          <img src="assets/shot_orcamentos_cadastro.jpg" alt="Tela de criação de orçamento com seleção de bases padrão" loading="lazy" class="zoomable" data-caption="Tela de criação de orçamento com seleção de bases padrão"><span class="zoom-hint"><svg><use href="#ic-zoom"/></svg></span>
+        </div>
+      </div>
+    </div>
+    <div class="mini-grid reveal">
+      <div class="mini-card"><div class="shot"><img src="assets/shot_bases_dados.jpg" alt="Tela de gerenciamento de bases de dados" loading="lazy" class="zoomable" data-caption="Tela de gerenciamento de bases de dados"><span class="zoom-hint"><svg><use href="#ic-zoom"/></svg></span></div><div class="meta"><b>Bases de dados</b><span>SINAPI, DNIT, SUDECAP, DER e base própria centralizadas</span></div></div>
+      <div class="mini-card"><div class="shot"><img src="assets/shot_importar.jpg" alt="Tela de importação de bases para o orçamento" loading="lazy" class="zoomable" data-caption="Tela de importação de bases para o orçamento"><span class="zoom-hint"><svg><use href="#ic-zoom"/></svg></span></div><div class="meta"><b>Importação</b><span>Composições e insumos importados em um clique</span></div></div>
+      <div class="mini-card"><div class="shot"><img src="assets/shot_bases_composicoes.jpg" alt="Tela de composições da base global" loading="lazy" class="zoomable" data-caption="Tela de composições da base global"><span class="zoom-hint"><svg><use href="#ic-zoom"/></svg></span></div><div class="meta"><b>Composições da base</b><span>17.938 composições oficiais disponíveis</span></div></div>
+    </div>
+
+    <!-- Planilha orçamentária -->
+    <div class="spotlight reveal">
+      <div class="spotlight-text">
+        <div class="eyebrow"><b>3.3</b> Planilha orçamentária</div>
+        <h3>Estrutura hierárquica com cálculo automático</h3>
+        <p>Capítulos, subcapítulos e itens organizados em EAP configurável, com numeração automática, BDI, drag and drop e suporte a múltiplas planilhas dentro do mesmo orçamento.</p>
+        <ul class="spotlight-list">
+          <li><svg><use href="#ic-check"/></svg> Numeração automática por nível hierárquico</li>
+          <li><svg><use href="#ic-check"/></svg> BDI aplicado globalmente ou por item</li>
+          <li><svg><use href="#ic-check"/></svg> Exportação em Excel e planilha analítica</li>
+        </ul>
+      </div>
+      <div class="spotlight-visual">
+        <span class="tag">Planilha orçamentária · R$ 4,5M</span>
+        <div class="device">
+          <div class="device-bar"><span></span><span></span><span></span><span class="url">/orcamentos/planilha</span></div>
+          <img src="assets/shot_planilha.jpg" alt="Tela de planilha orçamentária hierárquica" loading="lazy" class="zoomable" data-caption="Tela de planilha orçamentária hierárquica"><span class="zoom-hint"><svg><use href="#ic-zoom"/></svg></span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Insumos + Composições -->
+    <div class="spotlight reverse reveal">
+      <div class="spotlight-text">
+        <div class="eyebrow"><b>3.4</b> Insumos &amp; composições</div>
+        <h3>O custo nunca é digitado. Ele é calculado.</h3>
+        <p>Cada insumo alimenta uma composição, e cada composição alimenta a planilha. Editar o preço de um único insumo atualiza automaticamente todo o orçamento — com edição inline e filtros de utilizados e não utilizados.</p>
+        <ul class="spotlight-list">
+          <li><svg><use href="#ic-check"/></svg> Edição inline com atualização em cascata</li>
+          <li><svg><use href="#ic-check"/></svg> Filtro entre insumos utilizados e não utilizados</li>
+          <li><svg><use href="#ic-check"/></svg> Relação direta insumo → composição → planilha</li>
+        </ul>
+      </div>
+      <div class="spotlight-visual">
+        <span class="tag">Insumos do orçamento</span>
+        <div class="device">
+          <div class="device-bar"><span></span><span></span><span></span><span class="url">/orcamentos/insumos</span></div>
+          <img src="assets/shot_insumos.jpg" alt="Tela de insumos do orçamento" loading="lazy" class="zoomable" data-caption="Tela de insumos do orçamento"><span class="zoom-hint"><svg><use href="#ic-zoom"/></svg></span>
+        </div>
+      </div>
+    </div>
+    <div class="mini-grid reveal">
+      <div class="mini-card"><div class="shot"><img src="assets/shot_composicoes.jpg" alt="Tela de composições do orçamento" loading="lazy" class="zoomable" data-caption="Tela de composições do orçamento"><span class="zoom-hint"><svg><use href="#ic-zoom"/></svg></span></div><div class="meta"><b>Composições do orçamento</b><span>248 composições calculadas automaticamente</span></div></div>
+      <div class="mini-card"><div class="shot"><img src="assets/shot_multiplas_planilhas.jpg" alt="Tela de múltiplas planilhas por orçamento" loading="lazy" class="zoomable" data-caption="Tela de múltiplas planilhas por orçamento"><span class="zoom-hint"><svg><use href="#ic-zoom"/></svg></span></div><div class="meta"><b>Múltiplas planilhas</b><span>Vários cenários dentro de um mesmo projeto</span></div></div>
+      <div class="mini-card"><div class="shot"><img src="assets/shot_configuracoes.jpg" alt="Tela de configurações do orçamento" loading="lazy" class="zoomable" data-caption="Tela de configurações do orçamento"><span class="zoom-hint"><svg><use href="#ic-zoom"/></svg></span></div><div class="meta"><b>Configurações</b><span>BDI, níveis da EAP e dados do cliente</span></div></div>
+    </div>
+
+    <!-- Curva ABC -->
+    <div class="spotlight reveal">
+      <div class="spotlight-text">
+        <div class="eyebrow"><b>3.5</b> Curva ABC</div>
+        <h3>Enxergue onde está o custo antes de fechar o orçamento</h3>
+        <p>Itens classificados automaticamente em A, B e C por impacto financeiro. Editar o preço de um insumo direto na curva atualiza o orçamento inteiro na hora.</p>
+        <ul class="spotlight-list">
+          <li><svg><use href="#ic-check"/></svg> Classificação automática por classe A, B e C</li>
+          <li><svg><use href="#ic-check"/></svg> Edição do preço direto na curva</li>
+          <li><svg><use href="#ic-check"/></svg> Exportação em PDF e Excel</li>
+        </ul>
+      </div>
+      <div class="spotlight-visual">
+        <span class="tag">Curva ABC · 281 itens</span>
+        <div class="device">
+          <div class="device-bar"><span></span><span></span><span></span><span class="url">/orcamentos/curva-abc</span></div>
+          <img src="assets/shot_curva_abc.jpg" alt="Tela de curva ABC do orçamento" loading="lazy" class="zoomable" data-caption="Tela de curva ABC do orçamento"><span class="zoom-hint"><svg><use href="#ic-zoom"/></svg></span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Versionamento + Logs -->
+    <div class="spotlight reverse reveal" id="rastreabilidade">
+      <div class="spotlight-text">
+        <div class="eyebrow"><b>3.6</b> Versionamento &amp; auditoria</div>
+        <h3>Toda alteração vira uma revisão que pode ser restaurada</h3>
+        <p>Backups automáticos a cada cálculo importante e um log completo de cada ação — preço alterado, projeto calculado, importação concluída — sempre com mensagens claras.</p>
+        <ul class="spotlight-list">
+          <li><svg><use href="#ic-check"/></svg> Backup automático antes de cada restauração</li>
+          <li><svg><use href="#ic-check"/></svg> Nenhuma versão é apagada automaticamente</li>
+          <li><svg><use href="#ic-check"/></svg> Log com autor, data e hora de cada ação</li>
+        </ul>
+      </div>
+      <div class="spotlight-visual">
+        <span class="tag">Histórico de versões</span>
+        <div class="device">
+          <div class="device-bar"><span></span><span></span><span></span><span class="url">/orcamentos/versoes</span></div>
+          <img src="assets/shot_versoes.jpg" alt="Tela de versionamento do orçamento" loading="lazy" class="zoomable" data-caption="Tela de versionamento do orçamento"><span class="zoom-hint"><svg><use href="#ic-zoom"/></svg></span>
+        </div>
+      </div>
+    </div>
+    <div class="mini-grid reveal">
+      <div class="mini-card"><div class="shot"><img src="assets/shot_logs_sistema.jpg" alt="Tela de logs do sistema" loading="lazy" class="zoomable" data-caption="Tela de logs do sistema"><span class="zoom-hint"><svg><use href="#ic-zoom"/></svg></span></div><div class="meta"><b>Logs do sistema</b><span>Feedback em tempo real de cada operação</span></div></div>
+      <div class="mini-card"><div class="shot"><img src="assets/shot_logs_orcamento.jpg" alt="Tela de logs do orçamento" loading="lazy" class="zoomable" data-caption="Tela de logs do orçamento"><span class="zoom-hint"><svg><use href="#ic-zoom"/></svg></span></div><div class="meta"><b>Logs do orçamento</b><span>Histórico específico por projeto</span></div></div>
+      <div class="mini-card"><div class="shot"><img src="assets/shot_orcamentos_list.jpg" alt="Tela de listagem de orçamentos" loading="lazy" class="zoomable" data-caption="Tela de listagem de orçamentos"><span class="zoom-hint"><svg><use href="#ic-zoom"/></svg></span></div><div class="meta"><b>Todos os orçamentos</b><span>Editar, duplicar e excluir em um lugar só</span></div></div>
+    </div>
+
+    <!-- Relatórios -->
+    <div class="spotlight reveal">
+      <div class="spotlight-text">
+        <div class="eyebrow"><b>3.7</b> Relatórios</div>
+        <h3>Do caderno completo ao Excel, em poucos cliques</h3>
+        <p>Planilha analítica, sintética, curva ABC e caderno de orçamento completo — todos gerados automaticamente em PDF ou Excel, prontos para envio ao cliente.</p>
+        <ul class="spotlight-list">
+          <li><svg><use href="#ic-check"/></svg> Modelo base do Caderno de Orçamento em PDF</li>
+          <li><svg><use href="#ic-check"/></svg> Planilha analítica decomposta por insumo</li>
+          <li><svg><use href="#ic-check"/></svg> Exportação simultânea em PDF e Excel</li>
+        </ul>
+      </div>
+      <div class="spotlight-visual">
+        <span class="tag">Relatórios · R$ 4,4M</span>
+        <div class="device">
+          <div class="device-bar"><span></span><span></span><span></span><span class="url">/orcamentos/relatorios</span></div>
+          <img src="assets/shot_relatorios.jpg" alt="Tela de relatórios do orçamento" loading="lazy" class="zoomable" data-caption="Tela de relatórios do orçamento"><span class="zoom-hint"><svg><use href="#ic-zoom"/></svg></span>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- ============================================================ -->
+<!-- ANTES x DEPOIS                                                -->
+<!-- ============================================================ -->
+<section id="antes-depois">
+  <div class="wrap">
+    <div class="section-head center reveal" style="margin-left:auto;margin-right:auto">
+      <div class="eyebrow" style="justify-content:center"><b>—</b> Antes e depois</div>
+      <h2>Quatro passos manuais viraram um clique</h2>
+    </div>
+    <div class="solution-diagram reveal" style="grid-template-columns:repeat(4,1fr)">
+      <div class="sol-node"><span class="step">Antes · 01</span><b>Importar base específica</b><span>Repetido a cada novo projeto.</span></div>
+      <div class="sol-node"><span class="step">Antes · 02</span><b>Duplicar projeto</b><span>Usar um antigo como modelo.</span></div>
+      <div class="sol-node"><span class="step">Antes · 03</span><b>Reconfigurar tudo</b><span>Ajustar configurações genéricas.</span></div>
+      <div class="sol-node"><span class="step">Antes · 04</span><b>Só então, iniciar</b><span>Com risco de dados desatualizados.</span></div>
+    </div>
+    <div class="solution-diagram reveal" style="grid-template-columns:repeat(4,1fr);margin-top:16px">
+      <div class="sol-node" style="border-color:var(--indigo-500)"><span class="step" style="color:var(--ok)">Agora · 01</span><b>Bases centralizadas</b><span>Importadas uma única vez no sistema.</span></div>
+      <div class="sol-node" style="border-color:var(--indigo-500)"><span class="step" style="color:var(--ok)">Agora · 02</span><b>Projeto já configurado</b><span>Estrutura correta desde a criação.</span></div>
+      <div class="sol-node" style="border-color:var(--indigo-500)"><span class="step" style="color:var(--ok)">Agora · 03</span><b>Selecionar bases</b><span>Vinculadas sem duplicar dados.</span></div>
+      <div class="sol-node" style="border-color:var(--indigo-500)"><span class="step" style="color:var(--ok)">Agora · 04</span><b>Início imediato</b><span>Sem precisar de novas importações manuais.</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================ -->
+<!-- 6. BENEFÍCIOS                                                 -->
+<!-- ============================================================ -->
+<section id="beneficios" style="background:var(--mist)">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <div class="eyebrow"><b>04</b> Benefícios</div>
+      <h2>O que muda na prática, projeto após projeto</h2>
+    </div>
+    <div class="benefits-grid reveal">
+      <div class="benefit-card"><div class="ic"><svg><use href="#ic-refresh"/></svg></div><b>Menos retrabalho</b><span>Bases reutilizáveis eliminam importações repetidas entre projetos.</span></div>
+      <div class="benefit-card"><div class="ic"><svg><use href="#ic-zap"/></svg></div><b>Mais produtividade</b><span>Orçamentos que levavam dias para configurar iniciam em minutos.</span></div>
+      <div class="benefit-card"><div class="ic"><svg><use href="#ic-shield"/></svg></div><b>Auditoria completa</b><span>Todo preço, cálculo e exclusão fica registrado, com autor e data.</span></div>
+      <div class="benefit-card"><div class="ic"><svg><use href="#ic-database"/></svg></div><b>Atualização automática</b><span>Alterar um insumo propaga o novo custo por todo o orçamento.</span></div>
+      <div class="benefit-card"><div class="ic"><svg><use href="#ic-layers"/></svg></div><b>Bases reutilizáveis</b><span>SINAPI, DNIT, DER e SUDECAP disponíveis em qualquer projeto.</span></div>
+      <div class="benefit-card"><div class="ic"><svg><use href="#ic-bar-chart"/></svg></div><b>Curva ABC integrada</b><span>Prioridades de custo visíveis sem exportar planilha nenhuma.</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================ -->
+<!-- 8. ROADMAP                                                    -->
+<!-- ============================================================ -->
+<section id="roadmap" style="background:var(--mist)">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <div class="eyebrow"><b>05</b> Roadmap</div>
+      <h2>O que vem a seguir</h2>
+      <p>O FS-Orçamentos é desenvolvido internamente e continua evoluindo com cada novo projeto orçado.</p>
+    </div>
+    <div class="roadmap-grid reveal">
+      <div class="roadmap-card"><span class="idx">01</span><span class="status">Planejado</span><b>Histórico de preços</b><span>Acompanhar a variação de um insumo ao longo do tempo.</span></div>
+      <div class="roadmap-card"><span class="idx">02</span><span class="status">Planejado</span><b>Comparação de revisões</b><span>Ver lado a lado o que mudou entre duas versões.</span></div>
+      <div class="roadmap-card"><span class="idx">03</span><b>Múltiplas planilhas</b><span>Vários cenários de orçamento no mesmo projeto.</span></div>
+      <div class="roadmap-card"><span class="idx">04</span><span class="status">Planejado</span><b>Dashboard executivo</b><span>Indicadores consolidados para diretoria e clientes.</span></div>
+      <div class="roadmap-card"><span class="idx">05</span><span class="status">Planejado</span><b>Importação de fornecedores</b><span>Cotações externas direto na composição.</span></div>
+      <div class="roadmap-card"><span class="idx">06</span><span class="status">Planejado</span><b>Integrações</b><span>Conexão com outras plataformas da FS Consultores.</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================ -->
+<!-- 9. ENCERRAMENTO                                               -->
+<!-- ============================================================ -->
+<section class="closing" id="encerramento">
+  <div class="blueprint-bg"></div>
+  <div class="wrap closing-inner">
+    <div class="eyebrow">Encerramento</div>
+    <h2>O FS-Orçamentos transforma um processo tradicionalmente dependente de planilhas em uma plataforma corporativa integrada — com confiabilidade, rastreabilidade e velocidade na elaboração de orçamentos de obras.</h2>
+    <div class="closing-shot">
+      <div class="device-bar"><span></span><span></span><span></span><span class="url">app.fsconsultores.com.br</span></div>
+      <img src="assets/shot_planilha.jpg" alt="Visão geral da planilha orçamentária do FS-Orçamentos" loading="lazy" class="zoomable" data-caption="Visão geral da planilha orçamentária do FS-Orçamentos"><span class="zoom-hint"><svg><use href="#ic-zoom"/></svg></span>
+    </div>
+    <div class="footer">
+      <div class="brand"><span class="mark">FS</span><span>FS-Orçamentos<small>Desenvolvido internamente pela FS Consultores</small></span></div>
+      <span>© 2026 FS Consultores · suporte@fsconsultores.com.br</span>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- ============================================================ -->
+<!-- LIGHTBOX (expandir screenshots)                               -->
+<!-- ============================================================ -->
+<div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-hidden="true">
+  <div class="lightbox-figure">
+    <button class="lightbox-close" id="lightboxClose" aria-label="Fechar imagem">
+      <svg><use href="#ic-x"/></svg>
+    </button>
+    <img id="lightboxImg" src="" alt="">
+    <div class="lightbox-caption" id="lightboxCaption"></div>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
